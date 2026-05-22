@@ -1,7 +1,7 @@
 // src/api.js
 
-const BASE_URL = String(process.env.REACT_APP_API_URL) //env 파일에서 url string 타입으로 변환해서 담기
-const API_KEY = process.env.REACT_APP_API_KEY; // env파일에서 key 가져와 담기
+const BASE_URL = String(process.env.NEXT_PUBLIC_NEXON_API_URL) //env 파일에서 url string 타입으로 변환해서 담기
+const API_KEY = process.env.NEXT_PUBLIC_NEXON_API_KEY; // env파일에서 key 가져와 담기
 // GET 요청 예시
 export async function saveGetData(npcName, serverName, channel) {// 파라미터 (npc명, 서버명, 채널명)
     const url = new URL(BASE_URL); // 통신 할 url
@@ -53,8 +53,8 @@ export async function saveGetData(npcName, serverName, channel) {// 파라미터
 //   // src/api.js
   
 //   // 환경 변수에서 기본 URL과 API 키를 불러옵니다.
-//   const BASE_URL = String(process.env.REACT_APP_API_URL); // API URL을 문자열로 변환하여 담기
-//   const API_KEY = process.env.REACT_APP_API_KEY; // 환경 변수에서 API 키 가져오기
+//   const BASE_URL = String(process.env.NEXT_PUBLIC_NEXON_API_URL); // API URL을 문자열로 변환하여 담기
+//   const API_KEY = process.env.NEXT_PUBLIC_NEXON_API_KEY; // 환경 변수에서 API 키 가져오기
   
 //   // GET 요청 함수: 특정 NPC 상점 데이터를 조회합니다.
 //   export async function getData(npcName, serverName, channel) {

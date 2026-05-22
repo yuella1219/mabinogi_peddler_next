@@ -17,4 +17,4 @@ export const numberReplace = (num: number): string | number => {
     }
 };
 
-export const URL_KEY = process.env.PUBLIC_URL;
+export const URL_KEY = '/mabinogi_peddler_next';

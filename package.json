@@ -1,40 +1,24 @@
 {
-  "name": "my-app",
+  "name": "mabinogi_peddler_next",
   "version": "0.1.0",
   "private": true,
-  "homepage": "https://yuella1219.github.io/mabinogi_peddler",
   "dependencies": {
-    "@testing-library/jest-dom": "^5.17.0",
-    "@testing-library/react": "^13.4.0",
-    "@testing-library/user-event": "^13.5.0",
-    "@types/jest": "^29.5.14",
-    "@types/node": "^22.9.0",
-    "@types/react-dom": "^18.3.1",
-    "react": "^18.3.1",
-    "react-dom": "^18.3.1",
-    "react-router-dom": "^6.28.0",
-    "react-scripts": "^5.0.1",
+    "next": "^16.2.6",
+    "react": "^19.2.6",
+    "react-dom": "^19.2.6",
     "sass": "^1.81.0",
-    "style-component": "^0.0.1",
     "styled-components": "^6.1.13",
-    "use-context-selector": "^2.0.0",
-    "web-vitals": "^2.1.4"
+    "use-context-selector": "^2.0.0"
   },
   "scripts": {
-    "start": "react-scripts start",
-    "build": "react-scripts build",
-    "test": "react-scripts test",
-    "eject": "react-scripts eject",
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint .",
     "predeploy": "npm run build",
-    "deploy": "gh-pages -d build",
+    "deploy": "gh-pages -d out",
     "cache:clear": "npm cache clean --force && rm -rf node_modules package-lock.json && npm install",
-    "clean:all": "rm -rf node_modules package-lock.json build dist .next && npm cache clean --force && npm install"
-  },
-  "eslintConfig": {
-    "extends": [
-      "react-app",
-      "react-app/jest"
-    ]
+    "clean:all": "rm -rf node_modules package-lock.json build dist out .next && npm cache clean --force && npm install"
   },
   "browserslist": {
     "production": [
@@ -49,11 +33,13 @@
     ]
   },
   "devDependencies": {
-    "@babel/plugin-proposal-private-property-in-object": "^7.21.11",
-    "@types/react": "^18.3.18",
+    "@types/node": "^22.9.0",
+    "@types/react": "^19.2.15",
+    "@types/react-dom": "^19.2.3",
     "@types/styled-components": "^5.1.34",
+    "eslint": "^9.39.4",
+    "eslint-config-next": "^16.2.6",
     "gh-pages": "^6.2.0",
-    "tsconfig-paths": "^4.2.0",
-    "typescript": "^4.9.5"
+    "typescript": "^6.0.3"
   }
 }

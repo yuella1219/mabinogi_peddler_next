@@ -1,8 +1,10 @@
+'use client';
+
 import React from 'react';
 import {useState, useEffect, useRef} from 'react';
 import { useLoading, useNpcName } from 'core';
 import { RoadTimer, RoadArrivePlace } from 'screens';
-import { useNavigate } from "react-router-dom";
+import { useRouter } from 'next/navigation';
 
 interface RoadPageProps {
     aa : string;
@@ -14,7 +16,7 @@ interface RoadPageProps {
 export const RoadPage = () =>{
     const {setLoading} = useLoading(); // 로딩
     const { npcName, prevNpcName, setPrevNpcName } = useNpcName(); // 이동할 npc 이름 받아오기
-    const navigate = useNavigate(); // 시간 종료 시 페이지 이동 기능
+    const router = useRouter(); // 시간 종료 시 페이지 이동 기능
     const [arrive, setArrive]  = useState(false); // 페이지 이동 감지용
     const roadArea = useRef<HTMLDivElement>(null); // 이동맵 useRef는 리랜더링을 유발하지 않는다. 이걸 이제 알았네
     const isHolding = useRef(false); // 동작 감지
@@ -85,7 +87,7 @@ export const RoadPage = () =>{
     useEffect(()=>{
         if(arrive){
             setLoading(false);
-            navigate("/shop");
+            router.push('/shop');
         }
     }, [arrive])
 

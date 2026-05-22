@@ -1,24 +1,24 @@
 {
-  "short_name": "React App",
-  "name": "Create React App Sample",
+  "short_name": "마비노기 보부상",
+  "name": "마비노기 보부상 - 걸어서 에린 속으로",
   "icons": [
     {
-      "src": "favicon.ico",
+      "src": "/mabinogi_peddler_next/favicon.ico",
       "sizes": "64x64 32x32 24x24 16x16",
       "type": "image/x-icon"
     },
     {
-      "src": "logo192.png",
+      "src": "/mabinogi_peddler_next/logo192.png",
       "type": "image/png",
       "sizes": "192x192"
     },
     {
-      "src": "logo512.png",
+      "src": "/mabinogi_peddler_next/logo512.png",
       "type": "image/png",
       "sizes": "512x512"
     }
   ],
-  "start_url": ".",
+  "start_url": "/mabinogi_peddler_next/",
   "display": "standalone",
   "theme_color": "#000000",
   "background_color": "#ffffff"

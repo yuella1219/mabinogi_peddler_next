@@ -1,70 +1,47 @@
-# Getting Started with Create React App
+# mabinogi_peddler_next
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+마비노기 교역 NPC 상점 정보와 이동 경로를 확인하는 보부상 도우미입니다.
 
-## Available Scripts
+이 저장소는 기존 Create React App 기반 `mabinogi_peddler` 프로젝트를 Next.js App Router 기반으로 이식한 버전입니다.
 
-In the project directory, you can run:
+## 주요 변경
 
-### `npm start`
+- Create React App과 `react-scripts` 제거
+- Next.js App Router 구조 추가
+- `react-router-dom` 라우팅을 Next.js file-system routing과 `next/link`, `next/navigation`으로 변경
+- GitHub Pages 정적 배포를 위해 `output: 'export'`와 `/mabinogi_peddler_next` base path 설정
+- `public` 이미지 경로와 manifest metadata 정리
+- React 19 / Next 16 타입 체크 기준으로 SVG ref 타입 오류 수정
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+## 실행
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+```bash
+npm install
+npm run dev
+```
 
-### `npm test`
+개발 서버는 base path를 사용하므로 다음 주소에서 확인합니다.
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+```text
+http://localhost:3000/mabinogi_peddler_next
+```
 
-### `npm run build`
+## 검증
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+```bash
+npm run build
+npm run lint
+```
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+`npm run build`는 정적 export 결과를 `out` 디렉터리에 생성합니다.
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+## 환경 변수
 
-### `npm run eject`
+클라이언트에서 Nexon API를 직접 호출하는 기존 구조를 유지했습니다. 공개 가능한 값만 아래 이름으로 설정하세요.
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+```text
+NEXT_PUBLIC_NEXON_API_URL=
+NEXT_PUBLIC_NEXON_API_KEY=
+```
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
-
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
-
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
-
-## Learn More
-
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
-
-To learn React, check out the [React documentation](https://reactjs.org/).
-
-### Code Splitting
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
-
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+API 키를 숨겨야 한다면 정적 GitHub Pages 배포 대신 서버 런타임이 있는 배포 환경에서 API route 프록시로 분리해야 합니다.

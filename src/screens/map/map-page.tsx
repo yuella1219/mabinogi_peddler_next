@@ -1,6 +1,8 @@
+'use client';
+
 import React from 'react';
 import {useState, useEffect, useRef} from 'react';
-import {Link} from 'react-router-dom';
+import Link from 'next/link';
 import {URL_KEY, useLoading, useNpcName} from 'core'
 import {NpcData} from 'datas'
 
@@ -66,7 +68,7 @@ export const MapPage = () =>{
                         {uladhData.map((nm)=>(
                             <div className="map-btn-wrap" key={nm.id} 
                             style={{top:`${nm.pos.y}%`, left:`${nm.pos.x}%`}}>
-                                <Link to="/road-page" className="map-btn" 
+                                <Link href="/road-page" className="map-btn"
                                 onClick={()=>{
                                     setPrevNpcName(npcName)
                                     handleMoveMap(nm.name)
@@ -82,7 +84,7 @@ export const MapPage = () =>{
                     {belfastData.map((nm)=>(
                         <div className="map-btn-wrap" key={nm.id} 
                         style={{top:`${nm.pos.y}%`, left:`${nm.pos.x}%`}}>
-                            <Link to="/road-page" className="map-btn" 
+                            <Link href="/road-page" className="map-btn"
                             onClick={()=>{
                                 setPrevNpcName(npcName)
                                 handleMoveMap(nm.name)
@@ -98,7 +100,7 @@ export const MapPage = () =>{
                     {iriaData.map((nm)=>(
                         <div className="map-btn-wrap" key={nm.id} 
                         style={{top:`${nm.pos.y}%`, left:`${nm.pos.x}%`}}>
-                            <Link to="/road-page" className="map-btn" 
+                            <Link href="/road-page" className="map-btn"
                             onClick={()=>{
                                 setPrevNpcName(npcName)
                                 handleMoveMap(nm.name)
@@ -114,7 +116,7 @@ export const MapPage = () =>{
                     {uladhData.map((nm)=>(
                         <div className="map-btn-wrap" key={nm.id} 
                         style={{top:`${nm.pos.y}%`, left:`${nm.pos.x}%`}}>
-                            <Link to="/road-page" className="map-btn" 
+                            <Link href="/road-page" className="map-btn"
                             onClick={()=>{
                                 setPrevNpcName(npcName)
                                 handleMoveMap(nm.name)

@@ -1,3 +1,5 @@
+'use client';
+
 import React, {memo} from 'react';
 import {useState, useEffect} from 'react';
 import {NpcShopProps, NpcData} from 'datas'
