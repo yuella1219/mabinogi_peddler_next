@@ -17,11 +17,18 @@
     "isolatedModules": true,
     "jsx": "react-jsx",
     "incremental": true,
-    "baseUrl": "src",
     "paths": {
-      "@/*": [
-        "*"
-      ]
+      "@/*": ["./src/*"],
+      "core": ["./src/core"],
+      "core/*": ["./src/core/*"],
+      "datas": ["./src/datas"],
+      "datas/*": ["./src/datas/*"],
+      "image": ["./src/image"],
+      "image/*": ["./src/image/*"],
+      "screens": ["./src/screens"],
+      "screens/*": ["./src/screens/*"],
+      "type": ["./src/type"],
+      "type/*": ["./src/type/*"]
     },
     "plugins": [
       {
